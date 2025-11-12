@@ -1,0 +1,39 @@
+@charset "utf-8";
+/* CSS Document */
+body {background-color: blueviolet;}
+#wrapper2 {background-color: white; margin: 0px auto;width:900px;}
+#wrapper {background-color: white; margin: 0px auto;width:950px;}
+#logo {float:left;}
+#icon {float:right;}
+#Navigation {clear:both;word-spacing: 20px;border-top:solid black 1px;border-bottom:solid black 1px; margin: 5px 0px 5px 0px;padding: 15px 0px 15px 0px;}
+#Navigation a {font-family:Arial; font-size:18px;text-decoration-line: none;margin-left:10px;}
+#Navigation a:link {color:#000}
+#Navigation a:hover {color:#c60;}
+
+
+#Title {color:#c60;border-bottom:solid black 1px;}
+
+#LeftContent  {float:left; width:600px;}
+
+#LeftContent p {font-family: Arial; font-size: 12px;margin:10px opx 10px 0px;}
+
+#LeftContent img {border:solid black 1px;padding:5px;} 
+
+#RightContent {float:right;width:200px}
+#RightContent h4{color:#c60;}
+
+#boxes {background-color: red;}
+#modern-room {background-color: grey; margin: 0px auto;width:250px;}
+#traditional-room {background-color: grey; margin: 0px auto;width:250px;}
+#contemporary-room {background-color: grey; margin: px auto;width:250px;}
+#modern-room {float:left;}
+#traditional-room {float: left}
+#contemporary-room {float:left;}
+#Navigation {clear:both;word-spacing: 20px;border-top:solid black 1px;border-bottom:solid black 1px; margin: 5px 0px 5px 0px;padding: 15px 0px 15px 0px;}
+
+#Navigation a:hover {color: #c60}
+#Navigation a:link {color:#000}
+#Navigation a:hover {color:#c60;}
+
+#Footer {clear:both;padding:10px 50px 10px 400px; border-top:solid black 1px;}
+
